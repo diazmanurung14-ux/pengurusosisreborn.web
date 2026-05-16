@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSIS Digital - OSIS SUPM Ladong 2026</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="brand">OSIS SUPM Ladong</div>
+    <nav class="nav" aria-label="Menu">
+      <a href="#home" class="nav-link">HOME</a>
+      <a href="#pembina" class="nav-link">PEMBINA</a>
+      <a href="#anggota" class="nav-link">ANGGOTA</a>
+      <a href="#gallery" class="nav-link">GALLERY</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+  </header>
+
+  <!-- HERO / OPENING -->
+  <section id="home" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img class="hero-img" src="./foto.ramerame.jpg.jpeg" alt="" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">OSIS SUPM Ladong</h1>
+      <p class="marquee" aria-label="Teks berjalan">
+        <span>Selamat Datang di Web OSIS SUPM Ladong 2026. One time, One Dream, One Legacy</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="page">
+    <!-- PEMBINA / KETUA / WAKIL -->
+    <section id="pembina" class="section">
+      <div class="section-title-wrap reveal">
+        <h2 class="section-title">Profil Pengurus</h2>
+        <p class="section-sub">Gerakkan cursor atau klik foto untuk melihat.</p>
+      </div>
+
+      <div class="profile-row reveal">
+        <div class="profile-media">
+          <button class="profile-card" type="button" data-modal="pengurus" data-key="pembina" aria-label="Lihat profil Pembina">
+            <img class="profile-photo tilt" src="foto.jailani.jpg.jpeg" alt="Foto Pembina" />
+          </button>
+        </div>
+        <div class="profile-text">
+          <div class="badge">PEMBINA</div>
+          <h3 class="name">Abdul Qadir Jailani, S.Pi., M.Tr.Pi</h3>
+        </div>
+      </div>
+
+      <div class="profile-row reveal">
+        <div class="profile-media">
+          <button class="profile-card" type="button" data-modal="pengurus" data-key="ketua" aria-label="Lihat profil Ketua OSIS">
+            <img class="profile-photo tilt" src="foto.diaz.jpg.jpeg" alt="Foto Ketua OSIS" />
+          </button>
+        </div>
+        <div class="profile-text">
+          <div class="badge">KETUA OSIS</div>
+          <h3 class="name">Diaz Aditya Manurung</h3>
+        </div>
+      </div>
+
+      <div class="profile-row reveal">
+        <div class="profile-media">
+          <button class="profile-card" type="button" data-modal="pengurus" data-key="wakil" aria-label="Lihat profil Wakil Ketua OSIS">
+            <img class="profile-photo tilt" src="./foto.nazwan.jpg.jpeg" alt="Foto Wakil Ketua OSIS" />
+          </button>
+        </div>
+        <div class="profile-text">
+          <div class="badge">WAKIL KETUA OSIS</div>
+          <h3 class="name">M. Nazwan Ilham Pratama</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANGGOTA -->
+    <section id="anggota" class="section">
+      <div class="section-title-wrap reveal">
+        <h2 class="section-title">Anggota OSIS</h2>
+        <p class="section-sub">Klik foto untuk melihat detail (32 profil).</p>
+      </div>
+
+      <div class="members-grid reveal" id="membersGrid" aria-label="Daftar anggota OSIS"></div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+      <div class="section-title-wrap reveal">
+        <h2 class="section-title">Gallery Kegiatan</h2>
+        <p class="section-sub">Klik foto untuk melihat gambar kegiatan.</p>
+      </div>
+
+      <div class="gallery-grid reveal" id="galleryGrid" aria-label="Gallery kegiatan"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER / KONTAK -->
+  <section id="contact" class="section">
+    <div class="section-title-wrap reveal">
+      <h2 class="section-title"></h2>
+      <p class="section-sub">SUPM Ladong 2026</p>
+    </div>
+
+    <div
+      class="footer-card reveal"
+      style="background: rgba(255,255,255,.70); border: 1px solid rgba(7,35,58,.08); border-radius: 18px; padding: 18px; box-shadow: 0 10px 25px rgba(1, 36, 71, .14);"
+    >
+      <div style="display:flex; align-items:flex-start; gap:16px; flex-wrap:wrap;">
+        <div
+          style="font-weight:1000; letter-spacing:.6px; padding:8px 12px; border-radius:999px; background: rgba(11,91,211,.12); border: 1px solid rgba(11,91,211,.20); color: rgba(11,91,211,.95);"
+        >
+          SUPM Ladong 2026
+        </div>
+
+        <div style="min-width: 260px;">
+          <div style="font-weight:1000; font-size:18px; margin-bottom:6px;">Instagram OSIS</div>
+          <div style="color:#5a6b7b; font-weight:800;">
+            <a
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener"
+              style="color: inherit; text-decoration: underline;"
+              >@instagram_osissupmladong</a
+            >
+          </div>
+
+          <div style="font-weight:1000; font-size:18px; margin:14px 0 6px;">Alamat</div>
+          <div style="color:#5a6b7b; font-weight:800; line-height:1.5;">Jl. Laksamana Malahayati KM.26, Ladong, Mesjid Raya, Kabupaten Aceh Besar, Aceh 23001, Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Tutup">✕</button>
+      <div class="modal-body">
+        <img class="modal-img" id="modalImg" src="" alt="" />
+        <div class="modal-meta">
+          <div class="modal-badge" id="modalBadge"></div>
+          <h3 class="modal-name" id="modalTitle"></h3>
+          <p class="modal-role" id="modalRole"></p>
+          <p class="modal-hint">Tip: tekan <b>Esc</b> untuk menutup.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
